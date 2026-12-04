@@ -2,7 +2,7 @@
   --font-main: "Inter", Arial, sans-serif;
   --font-accent: "Press Start 2P", "Courier New", monospace;
   --weight-text: 400;
-  --weight-title: 700;
+  --weight-title: 785;
 
   --content-width: clamp(375px, 260.56px + 30.5164vw, 700px);
   --header-padding: clamp(120px, 117.18px + 0.7512vw, 128px);
